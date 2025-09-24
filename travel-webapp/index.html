@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eny-gma Travels & Tours</title>
+    <meta name="description" content="Eny-gma Travels & Tours — flights, hotels, visas, tours and corporate travel with trusted global partners.">
+    <meta name="theme-color" content="#003366">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="canonical" href="/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Eny-gma Travels & Tours" />
+    <meta property="og:description" content="Flights, hotels, visas, tours and corporate travel." />
+    <meta property="og:image" content="/favicon.ico" />
+    <meta property="og:url" content="/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function(){
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var shouldDark = stored ? stored === 'dark' : prefersDark;
+          var root = document.documentElement;
+          if (shouldDark) { root.classList.add('dark','force-dark'); root.classList.remove('force-light'); }
+          else { root.classList.remove('dark','force-dark'); root.classList.add('force-light'); }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
